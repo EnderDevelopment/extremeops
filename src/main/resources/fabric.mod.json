@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "jumpbooster",
+  "version": "1.0.0",
+  "name": "Jump Booster",
+  "description": "Receive extremely powerful gear whenever you jump.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.jumpbooster.JumpBoosterMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
